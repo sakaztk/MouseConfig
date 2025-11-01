@@ -1,0 +1,30 @@
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040004b0"
+        BEGIN
+            VALUE "CompanyName", "sakaztk"
+            VALUE "FileDescription", "Display and modify mouse settings"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "MouseConfig.exe"
+            VALUE "LegalCopyright", "Copyright (C) 2025 sakaztk"
+            VALUE "OriginalFilename", "MouseConfig.exe"
+            VALUE "ProductName", "MouseConfig"
+            VALUE "ProductVersion", "1.0.0.${GIT_COMMIT}"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x400, 1200
+    END
+END
