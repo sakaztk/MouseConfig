@@ -2,8 +2,8 @@
 #include <windows.h>
 
 VS_VERSION_INFO VERSIONINFO
- FILEVERSION 1,0,0,0
- PRODUCTVERSION 1,0,0,0
+ FILEVERSION 1,0,1,0
+ PRODUCTVERSION 1,0,1,0
  FILEFLAGSMASK 0x3fL
  FILEOS 0x40004L
  FILETYPE 0x1L
@@ -15,12 +15,12 @@ BEGIN
         BEGIN
             VALUE "CompanyName", "sakaztk"
             VALUE "FileDescription", "Display and modify mouse settings"
-            VALUE "FileVersion", "1.0.0.0"
+            VALUE "FileVersion", "1.0.1.0"
             VALUE "InternalName", "MouseConfig.exe"
             VALUE "LegalCopyright", "Copyright (C) 2025 sakaztk"
             VALUE "OriginalFilename", "MouseConfig.exe"
             VALUE "ProductName", "MouseConfig"
-            VALUE "ProductVersion", "1.0.0.${GIT_COMMIT}"
+            VALUE "ProductVersion", "1.0.1.${GIT_COMMIT}"
         END
     END
     BLOCK "VarFileInfo"
